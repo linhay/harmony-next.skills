@@ -47,7 +47,7 @@
 
 - 问题：ArkTS 调 C++ 插件时 Node-API/NAPI 文档和头文件怎么定位？
 - 目标文档：`harmony-next/references/ndkGuides/NDK开发与Node-API指南.md`、`harmony-next/references/JsEtsAPIReference/topics/misc/Node-API.md`、`harmony-next/references/JsEtsAPIReference/topics/misc/native_node_napi.h.md`
-- 必含验证：检查 `CMakeLists.txt` 是否链接 `libace_napi.z.so`，检查 `build-profile.json5` 的 `externalNativeBuild`；已有 native 工程时跑 `hvigorw --mode module -p module=entry@default assembleHap`，否则 blocked。
+- 必含验证：检查 `CMakeLists.txt` 是否链接 `libace_napi.z.so` 和 `libace_ndk.z.so`，检查 `build-profile.json5` 的旧 `externalNativeBuild` 说法与当前 `externalNativeOptions` 字段；确认 `ContentSlot`、`ArkUI_NativeNodeAPI_1`、Rust、FFI、`ndk-rust-ui`、`cargo build` 和 `rust_ui_create` 路径；已有 native 工程时跑 `hvigorw --mode module -p module=entry@default assembleHap`，否则 blocked。
 
 ### 7. Testing / Publishing / Security
 

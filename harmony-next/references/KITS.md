@@ -48,9 +48,11 @@
 - 快速命中：`rg -n "@ohos\\.(abilityAccessCtrl|security\\.)|permission|huks" INDEX.md | rg "JsEtsAPIReference/" | head`
 
 ### NDK（C API / 头文件）
-- 关键词：`napi` `arkui` `window` `ability`
-- 主入口：`JsEtsAPIReference/topics/**/<header>.h.md`
-- 快速命中：`rg -n "JsEtsAPIReference/topics/.*/.*\\.h\\.md$" INDEX.md | rg "(napi|arkui|window|ability)" | head`
+- 关键词：`NDK` `Node-API` `napi` `ArkUI Native` `ContentSlot` `NodeContent` `Rust` `FFI` `CMake`
+- 主入口：`ndkGuides/NDK开发与Node-API指南.md`、`JsEtsAPIReference/topics/**/<header>.h.md`
+- Rust 叠加模板：`templates/ndk-rust-ui/`
+- UI 挂载入口：`native_node_napi.h`、`native_interface.h`、`ArkUI_NativeNodeAPI_1`
+- 快速命中：`rg -n "(NDK|Node-API|ContentSlot|NodeContent|ArkUI_NativeNodeAPI|Rust|FFI)" INDEX.md | head`
 
 ## Kit 全名单（仅用于识别名称）
 

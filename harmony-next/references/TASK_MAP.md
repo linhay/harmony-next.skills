@@ -58,8 +58,9 @@
 
 ## NDK & Native
 - 推荐目录: ndkGuides/, JsEtsAPIReference/topics/
-- Keywords: NDK, Node-API, napi, C++, CMake, 跨语言互调
-- 快速命中: `rg -n "(Node-API|napi|CMake|NDK)" INDEX.md | head`
+- 可复制 Rust 入口: templates/ndk-rust-ui/
+- Keywords: NDK, ArkUI Native, Node-API, napi, ContentSlot, NodeContent, C++, Rust, FFI, CMake, 跨语言互调
+- 快速命中: `rg -n "(Node-API|napi|ArkUI Native|ContentSlot|NodeContent|Rust|FFI|CMake|NDK)" INDEX.md | head`
 
 ## Publishing
 - 推荐目录: publishing/, distribution/

@@ -46,6 +46,7 @@ After installation, ask your agent a HarmonyOS development question. It will fol
 | API reference | ArkTS、ArkUI、系统模块、API 版本确认 | [`JsEtsAPIReference/INDEX.md`](./harmony-next/references/JsEtsAPIReference/INDEX.md) |
 | Kit / 任务导航 | Find references by Kit or task | [`KITS.md`](./harmony-next/references/KITS.md) · [`TASK_MAP.md`](./harmony-next/references/TASK_MAP.md) |
 | API 26 snapshot | API 26.0.0 declarations, types, and signatures | [`api26/`](./harmony-next/references/JsEtsAPIReference/api26/) |
+| NDK / Rust UI | ArkUI Native, Node-API, Rust FFI, and a copyable bridge overlay | [`NDK guide`](./harmony-next/references/ndkGuides/NDK开发与Node-API指南.md) · [`ndk-rust-ui`](./harmony-next/references/templates/ndk-rust-ui/) |
 | DevEco / Emulator | HVD、hdc、uitest、抓包和诊断 | [`DevEco模拟器私有接口与AI自动化.md`](./harmony-next/references/ideGuides/DevEco模拟器私有接口与AI自动化.md) |
 | Minimal project | Empty Ability、构建和 smoke 测试 | [`empty-ability-app`](./harmony-next/references/templates/empty-ability-app/) |
 | Automation scripts | 设备证据、UI/UX、Trace、命令行工具 | [`scripts/`](./harmony-next/scripts/) |

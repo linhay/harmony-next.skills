@@ -17,6 +17,7 @@ SKILL_PATH = SKILL_ROOT / "SKILL.md"
 EMULATOR_PLAYBOOK_PATH = SKILL_ROOT / "references" / "ideGuides" / "DevEco模拟器私有接口与AI自动化.md"
 WEBVIEW_CDP_GUIDE_PATH = SKILL_ROOT / "references" / "ideGuides" / "ArkWeb WebView CDP调试与字段到达证明.md"
 EMPTY_ABILITY_TEMPLATE_ROOT = SKILL_ROOT / "references" / "templates" / "empty-ability-app"
+NDK_RUST_UI_TEMPLATE_ROOT = SKILL_ROOT / "references" / "templates" / "ndk-rust-ui"
 MINIMAL_SCAFFOLD_DOC_PATH = SKILL_ROOT / "references" / "quickStart" / "ets" / "minimal-project-scaffold.md"
 SCRIPT_ROOT = SKILL_ROOT / "scripts"
 sys.path.insert(0, str(SCRIPT_ROOT))
@@ -707,6 +708,44 @@ class SkillMetadataTests(unittest.TestCase):
 
         self.assertIn("页面入口与 smoke 组件解耦", self.minimal_scaffold_text)
         self.assertIn("Route/component split", self.skill_text)
+
+    def test_ndk_rust_ui_template_has_complete_bridge_skeleton(self) -> None:
+        required_paths = [
+            "README.md",
+            "entry/build-profile.fragment.json5",
+            "entry/src/main/cpp/CMakeLists.txt",
+            "entry/src/main/cpp/napi_init.cpp",
+            "entry/src/main/cpp/native_ui_ffi.cpp",
+            "entry/src/main/cpp/native_ui_ffi.h",
+            "entry/src/main/cpp/types/libentry/Index.d.ts",
+            "entry/src/main/ets/pages/Index.ets",
+            "rust/Cargo.toml",
+            "rust/src/lib.rs",
+        ]
+        for relative_path in required_paths:
+            with self.subTest(path=relative_path):
+                self.assertTrue((NDK_RUST_UI_TEMPLATE_ROOT / relative_path).is_file())
+
+        template_readme = (NDK_RUST_UI_TEMPLATE_ROOT / "README.md").read_text(encoding="utf-8")
+        cargo_text = (NDK_RUST_UI_TEMPLATE_ROOT / "rust" / "Cargo.toml").read_text(encoding="utf-8")
+        rust_text = (NDK_RUST_UI_TEMPLATE_ROOT / "rust" / "src" / "lib.rs").read_text(encoding="utf-8")
+        cmake_text = (NDK_RUST_UI_TEMPLATE_ROOT / "entry" / "src" / "main" / "cpp" / "CMakeLists.txt").read_text(
+            encoding="utf-8"
+        )
+        index_text = (NDK_RUST_UI_TEMPLATE_ROOT / "entry" / "src" / "main" / "ets" / "pages" / "Index.ets").read_text(
+            encoding="utf-8"
+        )
+
+        for fragment, text in [
+            ("cargo build", template_readme),
+            ('crate-type = ["staticlib"]', cargo_text),
+            ("rust_ui_create", rust_text),
+            ("libace_napi.z.so", cmake_text),
+            ("libace_ndk.z.so", cmake_text),
+            ("ContentSlot", index_text),
+        ]:
+            with self.subTest(fragment=fragment):
+                self.assertIn(fragment, text)
 
     def test_sync_release_version_updates_skill_and_readmes(self) -> None:
         self.require_readmes()

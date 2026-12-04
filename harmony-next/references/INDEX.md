@@ -4233,4 +4233,5 @@ quickStart/ets/概述.md
 quickStart/ets/编写第一个页面.md
 quickStart/ets/编写第二个页面.md
 templates/empty-ability-app/README.md
+templates/ndk-rust-ui/README.md
 testing/应用测试与Hypium指南.md

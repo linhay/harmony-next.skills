@@ -46,6 +46,7 @@ npx skills add linhay/harmony-next.skills --skill harmony-next
 | API 参考 | ArkTS、ArkUI、系统模块、API 版本确认 | [`JsEtsAPIReference/INDEX.md`](./harmony-next/references/JsEtsAPIReference/INDEX.md) |
 | Kit / 任务导航 | 按 Kit 或任务定位文档 | [`KITS.md`](./harmony-next/references/KITS.md) · [`TASK_MAP.md`](./harmony-next/references/TASK_MAP.md) |
 | API 26 快照 | API 26.0.0 声明、类型和签名 | [`api26/`](./harmony-next/references/JsEtsAPIReference/api26/) |
+| NDK / Rust UI | ArkUI Native、Node-API、Rust FFI 和可复制桥接模板 | [`NDK指南`](./harmony-next/references/ndkGuides/NDK开发与Node-API指南.md) · [`ndk-rust-ui`](./harmony-next/references/templates/ndk-rust-ui/) |
 | DevEco / Emulator | HVD、hdc、uitest、抓包和诊断 | [`DevEco模拟器私有接口与AI自动化.md`](./harmony-next/references/ideGuides/DevEco模拟器私有接口与AI自动化.md) |
 | 最小工程 | Empty Ability、构建和 smoke 测试 | [`empty-ability-app`](./harmony-next/references/templates/empty-ability-app/) |
 | 自动化脚本 | 设备证据、UI/UX、Trace、命令行工具 | [`scripts/`](./harmony-next/scripts/) |
