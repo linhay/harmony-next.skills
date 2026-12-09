@@ -104,8 +104,8 @@ python3 -m unittest discover -s harmony-next/tests -p 'test_*.py' -v
 
 | 当前发布 | 说明 |
 | --- | --- |
-| `v1.3.37` | [API 26.0.0 Release 声明快照](https://github.com/linhay/harmony-next.skills/releases/tag/v1.3.37) 已纳入；官网 guide、示例和差异说明持续补充 |
+| `v1.3.47` | [API 26.0.0 Release 声明快照](https://github.com/linhay/harmony-next.skills/releases/tag/v1.3.47) 已纳入；官网 guide、示例和差异说明持续补充 |
 
 ## 许可证
 
-MIT。文档来源为华为 HarmonyOS 官方资料，版权归原作者所有。
+本项目自有代码和原创内容遵循 [MIT 许可证](LICENSE)。随包的华为 HarmonyOS 资料及其他第三方内容不适用本项目的 MIT 授权，版权与使用条款以原权利人的声明为准。

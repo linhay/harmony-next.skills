@@ -104,8 +104,8 @@ python3 -m unittest discover -s harmony-next/tests -p 'test_*.py' -v
 
 | Current release | Notes |
 | --- | --- |
-| `v1.3.37` | [API 26.0.0 Release declaration snapshot](https://github.com/linhay/harmony-next.skills/releases/tag/v1.3.37) is included; official guides, examples, and change notes continue to be added |
+| `v1.3.47` | [API 26.0.0 Release declaration snapshot](https://github.com/linhay/harmony-next.skills/releases/tag/v1.3.47) is included; official guides, examples, and change notes continue to be added |
 
 ## License
 
-MIT. Documentation is derived from official Huawei HarmonyOS materials; copyrights remain with their respective owners.
+The project's original code and materials are covered by the [MIT license](LICENSE). The included Huawei HarmonyOS references and other third-party materials are not relicensed; the respective owners' rights and terms still apply.

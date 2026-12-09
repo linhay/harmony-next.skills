@@ -1234,7 +1234,6 @@ JsEtsAPIReference/topics/components/AtomicServiceNavigation.md
 JsEtsAPIReference/topics/components/AtomicServiceSearch.md
 JsEtsAPIReference/topics/components/AtomicServiceTabs.md
 JsEtsAPIReference/topics/components/AtomicServiceWeb.md
-JsEtsAPIReference/topics/components/Badge.md
 JsEtsAPIReference/topics/components/Blank.md
 JsEtsAPIReference/topics/components/Button.md
 JsEtsAPIReference/topics/components/CalendarPicker.md
@@ -1305,7 +1304,6 @@ JsEtsAPIReference/topics/components/Hyperlink.md
 JsEtsAPIReference/topics/components/LazyForEach.md
 JsEtsAPIReference/topics/components/LazyVGridLayout.md
 JsEtsAPIReference/topics/components/Line.md
-JsEtsAPIReference/topics/components/List.md
 JsEtsAPIReference/topics/components/ListItem.md
 JsEtsAPIReference/topics/components/ListItemGroup.md
 JsEtsAPIReference/topics/components/LoadingProgress.md
@@ -1315,7 +1313,6 @@ JsEtsAPIReference/topics/components/LongPressGesture.md
 JsEtsAPIReference/topics/components/MapComponent（地图组件）.md
 JsEtsAPIReference/topics/components/Marquee.md
 JsEtsAPIReference/topics/components/Matrix2D.md
-JsEtsAPIReference/topics/components/Menu.md
 JsEtsAPIReference/topics/components/MenuItem.md
 JsEtsAPIReference/topics/components/MenuItemGroup.md
 JsEtsAPIReference/topics/components/MultiNavigation.md
@@ -1340,7 +1337,6 @@ JsEtsAPIReference/topics/components/Polygon.md
 JsEtsAPIReference/topics/components/Polyline.md
 JsEtsAPIReference/topics/components/Popup.md
 JsEtsAPIReference/topics/components/Popup控制.md
-JsEtsAPIReference/topics/components/Progress.md
 JsEtsAPIReference/topics/components/ProgressButton.md
 JsEtsAPIReference/topics/components/ProgressButtonV2.md
 JsEtsAPIReference/topics/components/QRCode.md
@@ -1361,7 +1357,6 @@ JsEtsAPIReference/topics/components/SVG标签说明.md
 JsEtsAPIReference/topics/components/SaveButton.md
 JsEtsAPIReference/topics/components/Scroll.md
 JsEtsAPIReference/topics/components/ScrollBar.md
-JsEtsAPIReference/topics/components/Search.md
 JsEtsAPIReference/topics/components/SegmentButton.md
 JsEtsAPIReference/topics/components/SegmentButtonV2.md
 JsEtsAPIReference/topics/components/Select.md
@@ -1369,8 +1364,6 @@ JsEtsAPIReference/topics/components/SelectTitleBar.md
 JsEtsAPIReference/topics/components/SelectionMenu.md
 JsEtsAPIReference/topics/components/Shape.md
 JsEtsAPIReference/topics/components/SideBarContainer.md
-JsEtsAPIReference/topics/components/Slider.md
-JsEtsAPIReference/topics/components/Span.md
 JsEtsAPIReference/topics/components/SplitLayout.md
 JsEtsAPIReference/topics/components/Stack.md
 JsEtsAPIReference/topics/components/Stepper.md
@@ -1384,7 +1377,6 @@ JsEtsAPIReference/topics/components/SymbolGlyph.md
 JsEtsAPIReference/topics/components/SymbolSpan.md
 JsEtsAPIReference/topics/components/TabContent.md
 JsEtsAPIReference/topics/components/TabTitleBar.md
-JsEtsAPIReference/topics/components/Tabs.md
 JsEtsAPIReference/topics/components/TapGesture.md
 JsEtsAPIReference/topics/components/Text.md
 JsEtsAPIReference/topics/components/TextArea.md
@@ -1396,7 +1388,6 @@ JsEtsAPIReference/topics/components/TextTimer.md
 JsEtsAPIReference/topics/components/TimePicker.md
 JsEtsAPIReference/topics/components/Tips控制.md
 JsEtsAPIReference/topics/components/Toggle.md
-JsEtsAPIReference/topics/components/ToolBar.md
 JsEtsAPIReference/topics/components/ToolBarItem.md
 JsEtsAPIReference/topics/components/ToolBarV2.md
 JsEtsAPIReference/topics/components/TreeView.md
@@ -1407,11 +1398,20 @@ JsEtsAPIReference/topics/components/WithTheme.md
 JsEtsAPIReference/topics/components/XComponent.md
 JsEtsAPIReference/topics/components/Z序控制.md
 JsEtsAPIReference/topics/components/advanced.Counter.md
+JsEtsAPIReference/topics/components/badge.md
 JsEtsAPIReference/topics/components/cashierComponentManager (iap嵌入式收银台组件管理).md
 JsEtsAPIReference/topics/components/functionalButtonComponentManager(场景化融合Button组件管理).md
 JsEtsAPIReference/topics/components/functionalInputComponentManager(场景化融合Input组件管理).md
+JsEtsAPIReference/topics/components/list.md
 JsEtsAPIReference/topics/components/loginComponentManager (华为账号登录组件管理).md
+JsEtsAPIReference/topics/components/menu.md
 JsEtsAPIReference/topics/components/mutableBuilder.md
+JsEtsAPIReference/topics/components/progress.md
+JsEtsAPIReference/topics/components/search.md
+JsEtsAPIReference/topics/components/slider.md
+JsEtsAPIReference/topics/components/span.md
+JsEtsAPIReference/topics/components/tabs.md
+JsEtsAPIReference/topics/components/toolbar.md
 JsEtsAPIReference/topics/components/wrapBuilder.md
 JsEtsAPIReference/topics/components/主题.md
 JsEtsAPIReference/topics/components/事件独占控制.md
@@ -2002,6 +2002,7 @@ JsEtsAPIReference/topics/media/Scan Kit（统一扫码服务）.md
 JsEtsAPIReference/topics/media/SoundPool (音频池).md
 JsEtsAPIReference/topics/media/SystemSoundPlayer (音效播放器).md
 JsEtsAPIReference/topics/media/Types.md
+JsEtsAPIReference/topics/media/Video.md
 JsEtsAPIReference/topics/media/VideoDecoder.md
 JsEtsAPIReference/topics/media/VideoEncoder.md
 JsEtsAPIReference/topics/media/VideoOutput_Callbacks.md
@@ -2119,7 +2120,6 @@ JsEtsAPIReference/topics/media/preview_output.h.md
 JsEtsAPIReference/topics/media/ringtone（铃声服务）.md
 JsEtsAPIReference/topics/media/scanBarcode (默认界面扫码).md
 JsEtsAPIReference/topics/media/scanCore (扫码公共信息).md
-JsEtsAPIReference/topics/media/video.md
 JsEtsAPIReference/topics/media/video_output.h.md
 JsEtsAPIReference/topics/media/video_processing.h.md
 JsEtsAPIReference/topics/media/video_processing_types.h.md
@@ -2440,6 +2440,7 @@ JsEtsAPIReference/topics/misc/Driver Development Kit（驱动开发服务）.md
 JsEtsAPIReference/topics/misc/DriverExtensionContext.md
 JsEtsAPIReference/topics/misc/EGL.md
 JsEtsAPIReference/topics/misc/ElementName.md
+JsEtsAPIReference/topics/misc/Ellipse.md
 JsEtsAPIReference/topics/misc/EmbeddableUIAbilityContext.md
 JsEtsAPIReference/topics/misc/Enterprise Space Kit（企业数字空间服务）.md
 JsEtsAPIReference/topics/misc/EnterpriseAdminExtensionContext.md
@@ -2764,6 +2765,7 @@ JsEtsAPIReference/topics/misc/PictureInPicture_PipConfig.md
 JsEtsAPIReference/topics/misc/PlayImageAnimation.md
 JsEtsAPIReference/topics/misc/PointAnnotation.md
 JsEtsAPIReference/topics/misc/PointPredictor（报点预测功能）.md
+JsEtsAPIReference/topics/misc/Polygon.md
 JsEtsAPIReference/topics/misc/Preferences.md
 JsEtsAPIReference/topics/misc/Preview Kit（文件预览服务）.md
 JsEtsAPIReference/topics/misc/Preview.md
@@ -2809,6 +2811,7 @@ JsEtsAPIReference/topics/misc/Rdb_SubscribeCallback.md
 JsEtsAPIReference/topics/misc/Rdb_TableDetails.md
 JsEtsAPIReference/topics/misc/ReadStateCode（播报状态）.md
 JsEtsAPIReference/topics/misc/Reader Kit（阅读服务）.md
+JsEtsAPIReference/topics/misc/Rect.md
 JsEtsAPIReference/topics/misc/RemoteLocationExtensionAbility（定位扩展Ability）.md
 JsEtsAPIReference/topics/misc/RemoteLocationExtensionContext（定位扩展Context）.md
 JsEtsAPIReference/topics/misc/RemoteNotificationExtensionAbility（通知扩展Ability）.md
@@ -2818,13 +2821,13 @@ JsEtsAPIReference/topics/misc/Resource.md
 JsEtsAPIReference/topics/misc/ResourceManager_Configuration.md
 JsEtsAPIReference/topics/misc/Retrieval.md
 JsEtsAPIReference/topics/misc/RotateAnimation.md
+JsEtsAPIReference/topics/misc/SCSIPeripheralDDK.md
 JsEtsAPIReference/topics/misc/ScaleAnimation.md
 JsEtsAPIReference/topics/misc/Scan_PictureScanProgress.md
 JsEtsAPIReference/topics/misc/Scan_ScannerDevice.md
 JsEtsAPIReference/topics/misc/Scan_ScannerOptions.md
 JsEtsAPIReference/topics/misc/Scenario Fusion Kit（融合场景服务）.md
 JsEtsAPIReference/topics/misc/Screen Time Guard Kit（屏幕时间守护服务）.md
-JsEtsAPIReference/topics/misc/ScsiPeripheralDDK.md
 JsEtsAPIReference/topics/misc/ScsiPeripheral_BasicSenseInfo.md
 JsEtsAPIReference/topics/misc/ScsiPeripheral_CapacityInfo.md
 JsEtsAPIReference/topics/misc/ScsiPeripheral_Device.md
@@ -2838,6 +2841,7 @@ JsEtsAPIReference/topics/misc/ScsiPeripheral_RequestSenseRequest.md
 JsEtsAPIReference/topics/misc/ScsiPeripheral_Response.md
 JsEtsAPIReference/topics/misc/ScsiPeripheral_TestUnitReadyRequest.md
 JsEtsAPIReference/topics/misc/ScsiPeripheral_VerifyRequest.md
+JsEtsAPIReference/topics/misc/Select.md
 JsEtsAPIReference/topics/misc/SendableContext.md
 JsEtsAPIReference/topics/misc/SendableLruCache_K, V_.md
 JsEtsAPIReference/topics/misc/SendableResource.md
@@ -2856,9 +2860,11 @@ JsEtsAPIReference/topics/misc/Spatial Recon Kit（空间建模服务）.md
 JsEtsAPIReference/topics/misc/SpatialRecon.md
 JsEtsAPIReference/topics/misc/SpatialRelationUtil.md
 JsEtsAPIReference/topics/misc/Speech Kit（场景化语音服务）.md
+JsEtsAPIReference/topics/misc/Stack.md
 JsEtsAPIReference/topics/misc/Stage模型能力的接口.md
 JsEtsAPIReference/topics/misc/StartAbilityParameter.md
 JsEtsAPIReference/topics/misc/StatusBarViewExtensionAbility（状态栏扩展Ability）.md
+JsEtsAPIReference/topics/misc/Stepper.md
 JsEtsAPIReference/topics/misc/SysCap (系统能力).md
 JsEtsAPIReference/topics/misc/Test Kit（应用测试服务）.md
 JsEtsAPIReference/topics/misc/TextReader（朗读控件）.md
@@ -2884,10 +2890,10 @@ JsEtsAPIReference/topics/misc/UIExtensionContext.md
 JsEtsAPIReference/topics/misc/UIServiceExtensionConnectCallback.md
 JsEtsAPIReference/topics/misc/UIServiceProxy.md
 JsEtsAPIReference/topics/misc/UI界面.md
-JsEtsAPIReference/topics/misc/USBSerialDDK.md
+JsEtsAPIReference/topics/misc/USBSerialDdk.md
 JsEtsAPIReference/topics/misc/UsbConfigDescriptor.md
 JsEtsAPIReference/topics/misc/UsbControlRequestSetup.md
-JsEtsAPIReference/topics/misc/UsbDdk.md
+JsEtsAPIReference/topics/misc/UsbDDK.md
 JsEtsAPIReference/topics/misc/UsbDdkConfigDescriptor.md
 JsEtsAPIReference/topics/misc/UsbDdkEndpointDescriptor.md
 JsEtsAPIReference/topics/misc/UsbDeviceDescriptor.md
@@ -3035,7 +3041,6 @@ JsEtsAPIReference/topics/misc/div.md
 JsEtsAPIReference/topics/misc/divider.md
 JsEtsAPIReference/topics/misc/drag_and_drop.h.md
 JsEtsAPIReference/topics/misc/drawable_descriptor.h.md
-JsEtsAPIReference/topics/misc/ellipse.md
 JsEtsAPIReference/topics/misc/error_code.h.md
 JsEtsAPIReference/topics/misc/errorcode.h.md
 JsEtsAPIReference/topics/misc/exerciseSequenceHelper(锻炼记录类型常量).md
@@ -3243,7 +3248,6 @@ JsEtsAPIReference/topics/misc/petalMaps（拉起地图应用）.md
 JsEtsAPIReference/topics/misc/picker-view.md
 JsEtsAPIReference/topics/misc/picker.md
 JsEtsAPIReference/topics/misc/piece.md
-JsEtsAPIReference/topics/misc/polygon.md
 JsEtsAPIReference/topics/misc/polyline.md
 JsEtsAPIReference/topics/misc/popup.md
 JsEtsAPIReference/topics/misc/postCardAction.md
@@ -3266,7 +3270,6 @@ JsEtsAPIReference/topics/misc/raw_file_manager.h.md
 JsEtsAPIReference/topics/misc/rawfile.md
 JsEtsAPIReference/topics/misc/readerCore（阅读核心能力）.md
 JsEtsAPIReference/topics/misc/realName (华为账号实名认证服务).md
-JsEtsAPIReference/topics/misc/rect.md
 JsEtsAPIReference/topics/misc/rectifyCoordinate.md
 JsEtsAPIReference/topics/misc/refresh.md
 JsEtsAPIReference/topics/misc/relational_store.h.md
@@ -3284,7 +3287,6 @@ JsEtsAPIReference/topics/misc/scsi_peripheral_api.h.md
 JsEtsAPIReference/topics/misc/scsi_peripheral_types.h.md
 JsEtsAPIReference/topics/misc/search.md
 JsEtsAPIReference/topics/misc/security.md
-JsEtsAPIReference/topics/misc/select.md
 JsEtsAPIReference/topics/misc/serviceNotification（服务通知）.md
 JsEtsAPIReference/topics/misc/shared_mutex.h.md
 JsEtsAPIReference/topics/misc/shippingAddress (华为账号收货地址管理服务).md
@@ -3300,13 +3302,11 @@ JsEtsAPIReference/topics/misc/span.md
 JsEtsAPIReference/topics/misc/spatialRender.md
 JsEtsAPIReference/topics/misc/spatial_recon_interface.h.md
 JsEtsAPIReference/topics/misc/speechRecognizer（语音识别）.md
-JsEtsAPIReference/topics/misc/stack.md
 JsEtsAPIReference/topics/misc/start_options.h.md
 JsEtsAPIReference/topics/misc/staticMap（静态图）.md
 JsEtsAPIReference/topics/misc/status.h.md
 JsEtsAPIReference/topics/misc/statusBarManager（状态栏管理服务）.md
 JsEtsAPIReference/topics/misc/stepper-item.md
-JsEtsAPIReference/topics/misc/stepper.md
 JsEtsAPIReference/topics/misc/styled_string.h.md
 JsEtsAPIReference/topics/misc/stylusInteraction (手写笔交互功能).md
 JsEtsAPIReference/topics/misc/subjectSegmentation（主体分割）.md

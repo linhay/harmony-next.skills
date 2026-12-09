@@ -1234,7 +1234,6 @@ topics/components/AtomicServiceNavigation.md
 topics/components/AtomicServiceSearch.md
 topics/components/AtomicServiceTabs.md
 topics/components/AtomicServiceWeb.md
-topics/components/Badge.md
 topics/components/Blank.md
 topics/components/Button.md
 topics/components/CalendarPicker.md
@@ -1305,7 +1304,6 @@ topics/components/Hyperlink.md
 topics/components/LazyForEach.md
 topics/components/LazyVGridLayout.md
 topics/components/Line.md
-topics/components/List.md
 topics/components/ListItem.md
 topics/components/ListItemGroup.md
 topics/components/LoadingProgress.md
@@ -1315,7 +1313,6 @@ topics/components/LongPressGesture.md
 topics/components/MapComponent（地图组件）.md
 topics/components/Marquee.md
 topics/components/Matrix2D.md
-topics/components/Menu.md
 topics/components/MenuItem.md
 topics/components/MenuItemGroup.md
 topics/components/MultiNavigation.md
@@ -1340,7 +1337,6 @@ topics/components/Polygon.md
 topics/components/Polyline.md
 topics/components/Popup.md
 topics/components/Popup控制.md
-topics/components/Progress.md
 topics/components/ProgressButton.md
 topics/components/ProgressButtonV2.md
 topics/components/QRCode.md
@@ -1361,7 +1357,6 @@ topics/components/SVG标签说明.md
 topics/components/SaveButton.md
 topics/components/Scroll.md
 topics/components/ScrollBar.md
-topics/components/Search.md
 topics/components/SegmentButton.md
 topics/components/SegmentButtonV2.md
 topics/components/Select.md
@@ -1369,8 +1364,6 @@ topics/components/SelectTitleBar.md
 topics/components/SelectionMenu.md
 topics/components/Shape.md
 topics/components/SideBarContainer.md
-topics/components/Slider.md
-topics/components/Span.md
 topics/components/SplitLayout.md
 topics/components/Stack.md
 topics/components/Stepper.md
@@ -1384,7 +1377,6 @@ topics/components/SymbolGlyph.md
 topics/components/SymbolSpan.md
 topics/components/TabContent.md
 topics/components/TabTitleBar.md
-topics/components/Tabs.md
 topics/components/TapGesture.md
 topics/components/Text.md
 topics/components/TextArea.md
@@ -1396,7 +1388,6 @@ topics/components/TextTimer.md
 topics/components/TimePicker.md
 topics/components/Tips控制.md
 topics/components/Toggle.md
-topics/components/ToolBar.md
 topics/components/ToolBarItem.md
 topics/components/ToolBarV2.md
 topics/components/TreeView.md
@@ -1407,11 +1398,20 @@ topics/components/WithTheme.md
 topics/components/XComponent.md
 topics/components/Z序控制.md
 topics/components/advanced.Counter.md
+topics/components/badge.md
 topics/components/cashierComponentManager (iap嵌入式收银台组件管理).md
 topics/components/functionalButtonComponentManager(场景化融合Button组件管理).md
 topics/components/functionalInputComponentManager(场景化融合Input组件管理).md
+topics/components/list.md
 topics/components/loginComponentManager (华为账号登录组件管理).md
+topics/components/menu.md
 topics/components/mutableBuilder.md
+topics/components/progress.md
+topics/components/search.md
+topics/components/slider.md
+topics/components/span.md
+topics/components/tabs.md
+topics/components/toolbar.md
 topics/components/wrapBuilder.md
 topics/components/主题.md
 topics/components/事件独占控制.md
@@ -2002,6 +2002,7 @@ topics/media/Scan Kit（统一扫码服务）.md
 topics/media/SoundPool (音频池).md
 topics/media/SystemSoundPlayer (音效播放器).md
 topics/media/Types.md
+topics/media/Video.md
 topics/media/VideoDecoder.md
 topics/media/VideoEncoder.md
 topics/media/VideoOutput_Callbacks.md
@@ -2119,7 +2120,6 @@ topics/media/preview_output.h.md
 topics/media/ringtone（铃声服务）.md
 topics/media/scanBarcode (默认界面扫码).md
 topics/media/scanCore (扫码公共信息).md
-topics/media/video.md
 topics/media/video_output.h.md
 topics/media/video_processing.h.md
 topics/media/video_processing_types.h.md
@@ -2440,6 +2440,7 @@ topics/misc/Driver Development Kit（驱动开发服务）.md
 topics/misc/DriverExtensionContext.md
 topics/misc/EGL.md
 topics/misc/ElementName.md
+topics/misc/Ellipse.md
 topics/misc/EmbeddableUIAbilityContext.md
 topics/misc/Enterprise Space Kit（企业数字空间服务）.md
 topics/misc/EnterpriseAdminExtensionContext.md
@@ -2764,6 +2765,7 @@ topics/misc/PictureInPicture_PipConfig.md
 topics/misc/PlayImageAnimation.md
 topics/misc/PointAnnotation.md
 topics/misc/PointPredictor（报点预测功能）.md
+topics/misc/Polygon.md
 topics/misc/Preferences.md
 topics/misc/Preview Kit（文件预览服务）.md
 topics/misc/Preview.md
@@ -2809,6 +2811,7 @@ topics/misc/Rdb_SubscribeCallback.md
 topics/misc/Rdb_TableDetails.md
 topics/misc/ReadStateCode（播报状态）.md
 topics/misc/Reader Kit（阅读服务）.md
+topics/misc/Rect.md
 topics/misc/RemoteLocationExtensionAbility（定位扩展Ability）.md
 topics/misc/RemoteLocationExtensionContext（定位扩展Context）.md
 topics/misc/RemoteNotificationExtensionAbility（通知扩展Ability）.md
@@ -2818,13 +2821,13 @@ topics/misc/Resource.md
 topics/misc/ResourceManager_Configuration.md
 topics/misc/Retrieval.md
 topics/misc/RotateAnimation.md
+topics/misc/SCSIPeripheralDDK.md
 topics/misc/ScaleAnimation.md
 topics/misc/Scan_PictureScanProgress.md
 topics/misc/Scan_ScannerDevice.md
 topics/misc/Scan_ScannerOptions.md
 topics/misc/Scenario Fusion Kit（融合场景服务）.md
 topics/misc/Screen Time Guard Kit（屏幕时间守护服务）.md
-topics/misc/ScsiPeripheralDDK.md
 topics/misc/ScsiPeripheral_BasicSenseInfo.md
 topics/misc/ScsiPeripheral_CapacityInfo.md
 topics/misc/ScsiPeripheral_Device.md
@@ -2838,6 +2841,7 @@ topics/misc/ScsiPeripheral_RequestSenseRequest.md
 topics/misc/ScsiPeripheral_Response.md
 topics/misc/ScsiPeripheral_TestUnitReadyRequest.md
 topics/misc/ScsiPeripheral_VerifyRequest.md
+topics/misc/Select.md
 topics/misc/SendableContext.md
 topics/misc/SendableLruCache_K, V_.md
 topics/misc/SendableResource.md
@@ -2856,9 +2860,11 @@ topics/misc/Spatial Recon Kit（空间建模服务）.md
 topics/misc/SpatialRecon.md
 topics/misc/SpatialRelationUtil.md
 topics/misc/Speech Kit（场景化语音服务）.md
+topics/misc/Stack.md
 topics/misc/Stage模型能力的接口.md
 topics/misc/StartAbilityParameter.md
 topics/misc/StatusBarViewExtensionAbility（状态栏扩展Ability）.md
+topics/misc/Stepper.md
 topics/misc/SysCap (系统能力).md
 topics/misc/Test Kit（应用测试服务）.md
 topics/misc/TextReader（朗读控件）.md
@@ -2884,10 +2890,10 @@ topics/misc/UIExtensionContext.md
 topics/misc/UIServiceExtensionConnectCallback.md
 topics/misc/UIServiceProxy.md
 topics/misc/UI界面.md
-topics/misc/USBSerialDDK.md
+topics/misc/USBSerialDdk.md
 topics/misc/UsbConfigDescriptor.md
 topics/misc/UsbControlRequestSetup.md
-topics/misc/UsbDdk.md
+topics/misc/UsbDDK.md
 topics/misc/UsbDdkConfigDescriptor.md
 topics/misc/UsbDdkEndpointDescriptor.md
 topics/misc/UsbDeviceDescriptor.md
@@ -3035,7 +3041,6 @@ topics/misc/div.md
 topics/misc/divider.md
 topics/misc/drag_and_drop.h.md
 topics/misc/drawable_descriptor.h.md
-topics/misc/ellipse.md
 topics/misc/error_code.h.md
 topics/misc/errorcode.h.md
 topics/misc/exerciseSequenceHelper(锻炼记录类型常量).md
@@ -3243,7 +3248,6 @@ topics/misc/petalMaps（拉起地图应用）.md
 topics/misc/picker-view.md
 topics/misc/picker.md
 topics/misc/piece.md
-topics/misc/polygon.md
 topics/misc/polyline.md
 topics/misc/popup.md
 topics/misc/postCardAction.md
@@ -3266,7 +3270,6 @@ topics/misc/raw_file_manager.h.md
 topics/misc/rawfile.md
 topics/misc/readerCore（阅读核心能力）.md
 topics/misc/realName (华为账号实名认证服务).md
-topics/misc/rect.md
 topics/misc/rectifyCoordinate.md
 topics/misc/refresh.md
 topics/misc/relational_store.h.md
@@ -3284,7 +3287,6 @@ topics/misc/scsi_peripheral_api.h.md
 topics/misc/scsi_peripheral_types.h.md
 topics/misc/search.md
 topics/misc/security.md
-topics/misc/select.md
 topics/misc/serviceNotification（服务通知）.md
 topics/misc/shared_mutex.h.md
 topics/misc/shippingAddress (华为账号收货地址管理服务).md
@@ -3300,13 +3302,11 @@ topics/misc/span.md
 topics/misc/spatialRender.md
 topics/misc/spatial_recon_interface.h.md
 topics/misc/speechRecognizer（语音识别）.md
-topics/misc/stack.md
 topics/misc/start_options.h.md
 topics/misc/staticMap（静态图）.md
 topics/misc/status.h.md
 topics/misc/statusBarManager（状态栏管理服务）.md
 topics/misc/stepper-item.md
-topics/misc/stepper.md
 topics/misc/styled_string.h.md
 topics/misc/stylusInteraction (手写笔交互功能).md
 topics/misc/subjectSegmentation（主体分割）.md
